@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="NVIDIA NeMo Guardrails 2026 logo" width="96"></p>
 <h1 align="center">NVIDIA NeMo Guardrails 2026</h1>
 <p align="center">Open-source library that adds programmable input, output and tool-call guardrails to LLM and agentic applications</p>
+<p align="center"><b>NVIDIA NeMo Guardrails 2026 0.25.0 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -136,6 +137,14 @@ The library sends anonymous usage telemetry that excludes prompts, completions, 
 No. This repository is an independent reference page about the Windows setup, and the download button leads to our own download page. The source, releases and documentation live on GitHub at NVIDIA-NeMo/Guardrails and at docs.nvidia.com/nemo/guardrails.
 
 </details>
+
+<details>
+<summary>Where can I download NVIDIA NeMo Guardrails 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the NVIDIA NeMo Guardrails 2026 0.25.0 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: nemo guardrails 2026 free download, nemo guardrails 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
