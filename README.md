@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_nemo-guardrails-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_nemo-guardrails-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 NeMo Guardrails is NVIDIA's open-source library for putting safety and security controls around LLM and agentic applications. As of 29 December 2026 the repository at github.com/NVIDIA-NeMo/Guardrails (previously NVIDIA/NeMo-Guardrails) has 7,895 stars, 986 forks, 48 watchers and 342 open issues; it is Apache-2.0 licensed, was created on 18 April 2023 and its last push was today. Version 0.25.0 landed on PyPI on 19 November 2026 and requires Python 3.11 to 3.13.
@@ -27,7 +27,7 @@ Policies are written in YAML plus Colang 2 flows and can mix deterministic regex
 ![Check mode diagram from the NeMo Guardrails documentation: the application or agent harness calls the LLM directly and calls Guardrails to check prompts, responses, tool calls and tool results through POST /v1/checks or the hooks server, with Python SDK check_async and the Guardrail Model shown below](screenshots/nemo-guardrails-2026-2.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_nemo-guardrails-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_nemo-guardrails-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -151,7 +151,7 @@ Use the download button on this page — it opens the NVIDIA NeMo Guardrails 202
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_nemo-guardrails-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_nemo-guardrails-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
